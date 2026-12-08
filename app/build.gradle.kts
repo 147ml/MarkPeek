@@ -23,7 +23,7 @@ android {
     // 发布签名：keystore 与口令属隐私，不入库。
     // 本地构建在 ~/.gradle/gradle.properties（仓库外）配置 MARKPEEK_KEYSTORE_PATH /
     // MARKPEEK_STORE_PASSWORD / MARKPEEK_KEY_ALIAS / MARKPEEK_KEY_PASSWORD；
-    // 开源克隆没有 keystore 时不注册 release 签名，debug/release 回退系统 debug 签名，开箱可构建。
+    // 开源克隆没有 keystore 时不注册 release 签名：debug 用系统 debug 签名、release 产出 unsigned，开箱可构建。
     val releaseKeystore = providers.gradleProperty("MARKPEEK_KEYSTORE_PATH")
         .orElse(providers.environmentVariable("MARKPEEK_KEYSTORE_PATH"))
         .orElse("release.keystore")
