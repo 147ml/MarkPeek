@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      基础主题：所有颜色项都指向 @color/*，深浅色差异由 values-night/colors.xml 承担，
+      因此这里不需要 values-night/themes.xml。
+    -->
+    <style name="Theme.MarkPeek" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 颜色覆盖 -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- 状态栏与导航栏（导航栏图标明暗在 SystemBars 中按当前模式设置） -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/navigation_bar</item>
+
+        <!-- 状态栏亮色图标：蓝底保持白色图标 -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- 应用主题（两种模式共用同一份定义） -->
+    <style name="AppTheme" parent="Theme.MarkPeek" />
+
+    <!-- 工具栏标题样式 -->
+    <style name="TextAppearance_ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

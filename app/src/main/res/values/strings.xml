@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MarkPeek</string>
+    <string name="title_history">阅读记录</string>
+    <string name="title_reader">阅读</string>
+    <string name="open_file">打开文件</string>
+    <string name="no_history">还没有阅读记录</string>
+    <string name="tap_to_open">点击下方按钮打开 MD 文件</string>
+    <string name="file_unavailable">文件已不可访问</string>
+    <string name="file_deleted_title">文件不可访问</string>
+    <string name="file_deleted_message">文件已被删除或移动，是否删除这条历史记录？</string>
+    <string name="delete_entry">删除</string>
+    <string name="keep_entry">保留</string>
+    <string name="need_permission">需要文件读取权限</string>
+    <string name="load_error">无法加载文件</string>
+    <string name="load_error_reason">无法加载文件：%1$s</string>
+    <string name="link_unavailable">没有可以打开该链接的应用</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色：蓝色（深浅色模式保持一致，顶部栏沿用品牌蓝） -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#E3F2FD</color>
+    <!-- 用于浅色底/深色底之上的强调文字（文件类型字、操作文字、链接） -->
+    <color name="primary_accent">#1976D2</color>
+
+    <!-- 中性色 -->
+    <color name="background">#F5F7FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="icon_bg_disabled">#E5E7EB</color>
+    <color name="navigation_bar">#FFFFFF</color>
+    <!-- API 26 不支持浅色导航栏图标，退回深色底，避免白底白图标 -->
+    <color name="navigation_bar_legacy">#1A1A1A</color>
+
+    <!-- 文字色 -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- 功能色 -->
+    <color name="success">#059669</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#E53935</color>
+
+    <!-- Markwon 渲染主题色 -->
+    <color name="md_link">#1976D2</color>
+    <color name="md_code_text">#37474F</color>
+    <color name="md_code_bg">#EEF1F4</color>
+    <color name="md_code_block_bg">#F6F8FA</color>
+    <color name="md_code_block_text">#24292F</color>
+    <color name="md_quote_bar">#D7DDE4</color>
+    <color name="md_quote_bg">#F2F4F7</color>
+    <color name="md_rule">#E6E9EE</color>
+    <color name="md_list_item">#6B7280</color>
+    <color name="md_table_border">#D0D7DE</color>
+    <color name="md_table_header_bg">#F2F4F7</color>
+</resources>
