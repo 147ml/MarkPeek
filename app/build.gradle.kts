@@ -16,11 +16,11 @@ android {
         applicationId = "com.markpeek"
         minSdk = 26
         targetSdk = 34
-        versionCode = 20
-        versionName = "2.1.1"
+        versionCode = 21
+        versionName = "2.2.0"
     }
 
-    // 发布签名：keystore 与口令属隐私，不入库。
+    // 发布签名：keystore 与口令不入库。
     // 本地构建在 ~/.gradle/gradle.properties（仓库外）配置 MARKPEEK_KEYSTORE_PATH /
     // MARKPEEK_STORE_PASSWORD / MARKPEEK_KEY_ALIAS / MARKPEEK_KEY_PASSWORD；
     // 开源克隆没有 keystore 时不注册 release 签名：debug 用系统 debug 签名、release 产出 unsigned，开箱可构建。
